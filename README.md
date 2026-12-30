@@ -228,7 +228,7 @@ As this is a student project created for The Odin Project curriculum, it is curr
 
 ## Contact
 
-Adrien Newman - [@MK_DlR](https://x.com/MK_DlR) - adriennewman92@gmail.com
+Adrien Newman - [@MK_DlR](https://twitter.com/MK_DlR) - adriennewman92@gmail.com
 
 Project Link: [Repository](https://github.com/MK-DlR/messaging-app) & [Live Demo](https://messaging-app-bice-nine.vercel.app/)
 
