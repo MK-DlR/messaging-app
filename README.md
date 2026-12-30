@@ -120,7 +120,7 @@ To get a local copy up and running, follow these steps.
    cp backend/.env.example backend/.env
    cp frontend/.env.example frontend/.env
    ```
-   Open each `.env` file and fill in your `DATABASE_URL` and `JWT_SECRET`.
+   Open `backend/.env` and fill in your `DATABASE_URL` and `JWT_SECRET`.
 4. Set up the database<br />
    From the `backend` folder:
    ```sh
@@ -137,7 +137,7 @@ To get a local copy up and running, follow these steps.
    ```sh
    node --watch app.js
    ```
-   Frontend (from `/frontend`):
+   Frontend (from `/frontend`, in a separate terminal):
    ```sh
    npm run dev
    ```
