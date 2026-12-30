@@ -98,7 +98,7 @@ To get a local copy up and running, follow these steps.
 
 ### Installation
 
-1. Clone the repository
+1. Clone the repo
    ```sh
    git clone https://github.com/MK-DlR/messaging-app.git
    cd messaging-app
