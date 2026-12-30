@@ -94,7 +94,7 @@ To get a local copy up and running, follow these steps.
 
 - Node.js (recommended v22+)
 - npm
-- PostgreSQL database
+- PostgreSQL (local instance, or a [Neon](https://neon.tech) account - free tier works)
 
 ### Installation
 
@@ -114,26 +114,35 @@ To get a local copy up and running, follow these steps.
    cd ../backend
    npm install
    ```
-3. Set up environment variables<br />
+3. Create a Neon database<br />
+   Skip this step if you already have a local PostgreSQL database.
+   1. Sign up for a free account at https://neon.tech
+   2. Create a new project
+   3. Open the project dashboard and copy the PostgreSQL connection string
+   4. The connection string should look similar to:
+      ```text
+      postgresql://username:password@host/database?sslmode=require
+      ```
+4. Set up environment variables<br />
    From the root `messaging-app` folder:
    ```sh
    cp backend/.env.example backend/.env
    cp frontend/.env.example frontend/.env
    ```
-   Open `backend/.env` and fill in your `DATABASE_URL` and `JWT_SECRET`.
-4. Set up the database<br />
+   Open `backend/.env` and fill in your `DATABASE_URL` (from Neon or your local PostgreSQL database) and `JWT_SECRET`.
+5. Set up the database<br />
    From the `backend` folder:
    ```sh
    npx prisma migrate dev --name init
    npx prisma generate
    ```
-5. Seed the database<br />
+6. Seed the database<br />
    Still from the `backend` folder:
    ```sh
    node prisma/seed.js
    ```
    This will create a default "Main Chat" channel and a guest user account.
-6. Start the application<br />
+7. Start the application<br />
    Backend (from `/backend`):
    ```sh
    node --watch app.js
@@ -143,7 +152,7 @@ To get a local copy up and running, follow these steps.
    npm run dev
    ```
    Start the backend before the frontend, otherwise API calls on initial load will fail.
-7. Open the app
+8. Open the app
    - Frontend: `http://localhost:5173`
    - Backend: `http://localhost:3000`
 
